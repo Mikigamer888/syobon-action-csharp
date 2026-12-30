@@ -1,0 +1,7 @@
+.vs
+native/x64
+native/x86
+**/bin
+**/obj
+PORTING_MAP.md
+Source.zip
